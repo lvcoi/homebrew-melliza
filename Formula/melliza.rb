@@ -11,7 +11,7 @@ class Melliza < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/lvcoi/melliza/releases/download/v0.1.0/melliza_0.1.0_darwin_amd64.tar.gz"
-      sha256 "4d2aff436180e0460a31dfadce6f1701bd2a1619fa129a002406b22f97c61689"
+      sha256 "0af70ae85a88693943b4f18a567245534d55842d67646216d8b76be4439b1ba8"
 
       define_method(:install) do
         bin.install "melliza"
@@ -19,7 +19,7 @@ class Melliza < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/lvcoi/melliza/releases/download/v0.1.0/melliza_0.1.0_darwin_arm64.tar.gz"
-      sha256 "2af755b4b1e0d9953707d2a3ff27c199e5d8b1be4228cfda71f1e093a89e4aaf"
+      sha256 "0f263cee0ec952747024409cc8018a9643e0a954ee1cc136b5e2a40dd9133f3f"
 
       define_method(:install) do
         bin.install "melliza"
@@ -30,14 +30,14 @@ class Melliza < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/lvcoi/melliza/releases/download/v0.1.0/melliza_0.1.0_linux_amd64.tar.gz"
-      sha256 "5b82e3a0bf1ebf0d34d90d67deaa9f446d48cdf8bba87f177e4e2ed03ecfae68"
+      sha256 "e5603aa76cf1528c51606af12b8455547192bab9902f4f77d7d3409935043fe9"
       define_method(:install) do
         bin.install "melliza"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/lvcoi/melliza/releases/download/v0.1.0/melliza_0.1.0_linux_arm64.tar.gz"
-      sha256 "9855a76bdca9303e2c124594f31ccd8735565f5c26e689bf9d5e2c2d8f092ace"
+      sha256 "30e950138de575403b4ce29018a1e2c9fcee9ded1f1c446a7c50d3f3b94422cd"
       define_method(:install) do
         bin.install "melliza"
       end
